@@ -10,5 +10,7 @@ El documento incluye la estructura normativa completa, la matriz analítica de p
 
 adjunto informe noteboooklm [resumen Gemini Notebook.html](https://github.com/user-attachments/files/36590203/resumen.Gemini.Notebook.html)
 
- adjunto enlace de presentacion/enlace-gamma.md https://notebooklm.link.google/1rKOtMgg3gmP
+ adjunto enlace de presentacion/enlace-gemini https://notebooklm.link.google/1rKOtMgg3gmP
+
+ adjunto investigacion usando gemini cpiando a gamma https://gamma.app/docs/Informe-de-higiene-seguridad-ocupacional-y-ergonomia-q4qo09ge36o2mzb
 
