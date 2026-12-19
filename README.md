@@ -6,7 +6,9 @@
 # 01-investigacion :He generado la síntesis detallada sobre los **riesgos en el trabajo de planta, su prevención, la dotación de EPP (Res. SRT 299/2011) y el protocolo de ergonomía (Res. SRT 886/2015)** y la he guardado en el archivo **`sintesis_riesgos_prevencion_planta.docx`** dentro de tu panel de estudio.
 
 El documento incluye la estructura normativa completa, la matriz analítica de peligros por sector operativo (hornos, amasadoras, pisos resbaladizos, cámaras frigoríficas y congelado) y el plan de prevención ergonómica tanto para planta como para las operaciones de reparto.
-[sintesis_riesgos_prevencion_planta (1).docx](https://github.com/user-attachments/files/36589942/sintesis_riesgos_prevencion_planta.1.docx)
+ adjunto 01investigacion/sintesis [sintesis_riesgos_prevencion_planta (1).docx](https://github.com/user-attachments/files/36589942/sintesis_riesgos_prevencion_planta.1.docx)
 
-[resumen Gemini Notebook.html](https://github.com/user-attachments/files/36590203/resumen.Gemini.Notebook.html)
+adjunto informe noteboooklm [resumen Gemini Notebook.html](https://github.com/user-attachments/files/36590203/resumen.Gemini.Notebook.html)
+
+ adjunto enlace de presentacion/enlace-gamma.md https://notebooklm.link.google/1rKOtMgg3gmP
 
