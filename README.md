@@ -8,3 +8,5 @@
 El documento incluye la estructura normativa completa, la matriz analítica de peligros por sector operativo (hornos, amasadoras, pisos resbaladizos, cámaras frigoríficas y congelado) y el plan de prevención ergonómica tanto para planta como para las operaciones de reparto.
 [sintesis_riesgos_prevencion_planta (1).docx](https://github.com/user-attachments/files/36589942/sintesis_riesgos_prevencion_planta.1.docx)
 
+[resumen Gemini Notebook.html](https://github.com/user-attachments/files/36590203/resumen.Gemini.Notebook.html)
+
